@@ -19,7 +19,8 @@ if (!process.env.MONGODB_URI || !process.env.JWT_SECRET) {
 
 const app = express();
 
-app.use(cors());
+const allowedOrigins = process.env.CLIENT_URL ? process.env.CLIENT_URL.split(",") : true;
+app.use(cors({ origin: allowedOrigins }));
 app.use(express.json());
 
 app.get("/api/health", (req, res) => {
