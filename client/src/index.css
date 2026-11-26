@@ -31,6 +31,9 @@
   --ink-border: #2e3b57;
   --ink-header-bg: rgba(15, 22, 38, 0.85);
   --ink-error: #f97066;
+  .map-tiles {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6);
+  }
   color-scheme: dark; 
 }
 
