@@ -19,6 +19,7 @@
   --ink-cat-mysteries: #2f7f7a;
   --ink-cat-myths: #e07a5f;
   --ink-header-bg: rgba(255, 255, 255, 0.85);
+  --ink-error: #b42318;
 }
 
 :root[data-theme="night"] {
@@ -29,6 +30,10 @@
   --ink-muted: #a3adc2;
   --ink-border: #2e3b57;
   --ink-header-bg: rgba(15, 22, 38, 0.85);
+  --ink-error: #f97066;
+  .map-tiles {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6);
+  }
   color-scheme: dark; 
 }
 
@@ -38,6 +43,7 @@
   --color-ink-accent: var(--ink-accent);
   --color-ink-border: var(--ink-border);
   --color-ink-surface: var(--ink-surface);
+  --color-ink-error: var(--ink-error);
   --font-heading: var(--ink-font-heading);
   --font-body: var(--ink-font-body);
   --radius-ink: var(--ink-radius);

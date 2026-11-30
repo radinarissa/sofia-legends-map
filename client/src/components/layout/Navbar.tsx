@@ -64,7 +64,7 @@ export default function Navbar() {
         <Box sx={{ flexGrow: 1 }} />
 
         {}
-        <Box component="nav" sx={{ display: { xs: "none", md: "flex" }, gap: 1, alignItems: "center" }}>
+        <Box component="nav" sx={{ display: { xs: "none", lg: "flex" }, gap: 1, alignItems: "center" }}>
           {links.map((link) => (
             <Button key={link.to} component={NavLink} to={link.to} end={link.to === "/"} color="inherit" className="nav-link">
               {link.label}
@@ -103,7 +103,7 @@ export default function Navbar() {
         </Box>
 
         <ThemeToggle />
-        <IconButton sx={{ display: { md: "none" } }} onClick={() => setDrawerOpen(true)} aria-label="Отвори менюто">
+        <IconButton sx={{ display: { lg: "none" } }} onClick={() => setDrawerOpen(true)} aria-label="Отвори менюто">
           <MenuIcon />
         </IconButton>
       </Toolbar>
