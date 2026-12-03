@@ -17,7 +17,7 @@ export default function ScarinessSlider({ min = 1, max = 5, onChange }: Scarines
 
   return (
     <div className="px-2">
-      <p id="filter-scariness-label" className="m-0 text-sm text-ink-muted">
+      <p id="filter-scariness-label" className="m-0 text-sm text-app-muted">
         Страшност: {min}–{max}
       </p>
       <Slider

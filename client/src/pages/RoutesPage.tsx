@@ -12,7 +12,7 @@ export default function RoutesPage() {
 
       <header>
         <h1 className="m-0 text-3xl font-semibold md:text-4xl">Нощни разходки</h1>
-        <p className="mb-0 mt-2 max-w-2xl text-ink-muted">
+        <p className="mb-0 mt-2 max-w-2xl text-app-muted">
           Тематични маршрути през легендите на София. Изберете един, вземете фенерче и тръгвайте.
         </p>
       </header>
@@ -24,7 +24,7 @@ export default function RoutesPage() {
       {!isPending &&
         !isError &&
         (walks.length === 0 ? (
-          <div className="ink-card p-6 text-center text-ink-muted">Още няма маршрути.</div>
+          <div className="app-card p-6 text-center text-app-muted">Още няма маршрути.</div>
         ) : (
           <ul className="m-0 grid list-none gap-4 p-0 md:grid-cols-2">
             {walks.map((walk) => (

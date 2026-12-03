@@ -21,7 +21,7 @@ export default function ConfirmDialog({
 }: ConfirmDialogProps) {
   return (
     <Dialog open={open} onClose={isPending ? undefined : onClose} aria-labelledby="confirm-dialog-title">
-      <DialogTitle id="confirm-dialog-title" sx={{ fontFamily: "var(--ink-font-heading)" }}>
+      <DialogTitle id="confirm-dialog-title" sx={{ fontFamily: "var(--app-font-heading)" }}>
         {title}
       </DialogTitle>
       <DialogContent>

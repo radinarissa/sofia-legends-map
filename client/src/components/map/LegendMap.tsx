@@ -14,7 +14,7 @@ interface LegendMapProps {
 
 export default function LegendMap({ legends }: LegendMapProps) {
   return (
-    <div className="ink-card overflow-hidden">
+    <div className="app-card overflow-hidden">
       <MapContainer center={SOFIA_CENTER} zoom={12} scrollWheelZoom className="h-[60vh] w-full md:h-[520px]">
         <BaseTileLayer />
         {}

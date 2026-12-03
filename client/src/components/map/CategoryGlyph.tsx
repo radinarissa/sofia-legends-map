@@ -8,7 +8,7 @@ interface CategoryGlyphProps {
 export default function CategoryGlyph({ category }: CategoryGlyphProps) {
   return (
     <span
-      className={`category-bg--${category} inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-white`}
+      className={`category-bg--${category} inline-flex h-6 w-6 shrapp-0 items-center justify-center rounded-full text-white`}
       aria-hidden="true"
     >
       <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 fill-current">

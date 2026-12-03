@@ -29,7 +29,7 @@ export default function MapPage() {
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-3xl font-semibold md:text-4xl">Карта на легендите</h1>
-          <p className="mt-2 text-ink-muted">
+          <p className="mt-2 text-app-muted">
             {isPending ? "Търсим легендите из града..." : `${legends.length} легенди из София и околностите`}
           </p>
         </div>
@@ -61,7 +61,7 @@ export default function MapPage() {
           </div>
         </Drawer>
       ) : (
-        <section className="ink-card p-4 md:p-5" aria-label="Филтри">
+        <section className="app-card p-4 md:p-5" aria-label="Филтри">
           {filterPanel}
         </section>
       )}

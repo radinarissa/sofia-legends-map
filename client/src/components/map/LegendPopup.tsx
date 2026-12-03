@@ -13,7 +13,7 @@ export default function LegendPopup({ legend }: LegendPopupProps) {
     <div className="flex max-w-60 flex-col gap-2">
       <Chip label={CATEGORY_LABELS[legend.category]} size="small" color="primary" variant="outlined" className="self-start" />
       <h3 className="m-0 text-lg font-semibold leading-tight">{legend.title}</h3>
-      <p className="m-0 text-sm text-ink-muted">{legend.shortDescription}</p>
+      <p className="m-0 text-sm text-app-muted">{legend.shortDescription}</p>
       <p className="m-0 flex items-center gap-2 text-sm">
         Страшност: <ScarinessDots value={legend.scariness} />
       </p>

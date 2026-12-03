@@ -23,15 +23,15 @@ export default function RouteCard({ walk }: RouteCardProps) {
           </div>
 
           <h2 className="m-0 text-xl font-semibold leading-snug">{walk.title}</h2>
-          <p className="m-0 line-clamp-3 text-ink-muted">{walk.description}</p>
+          <p className="m-0 line-clamp-3 text-app-muted">{walk.description}</p>
 
           {}
           <p className="m-0 mt-auto text-sm">
-            <span className="text-ink-muted">Спирки: </span>
+            <span className="text-app-muted">Спирки: </span>
             {walk.legends.map((legend) => legend.title).join(" → ")}
           </p>
 
-          {walk.bestTime && <p className="m-0 text-xs text-ink-muted">Най-подходящо: {walk.bestTime}</p>}
+          {walk.bestTime && <p className="m-0 text-xs text-app-muted">Най-подходящо: {walk.bestTime}</p>}
         </CardContent>
       </CardActionArea>
     </Card>

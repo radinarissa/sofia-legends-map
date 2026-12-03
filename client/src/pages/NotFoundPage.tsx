@@ -4,10 +4,10 @@ import SurpriseButton from "../components/common/SurpriseButton";
 
 export default function NotFoundPage() {
   return (
-    <section className="ink-card mx-auto max-w-xl px-6 py-12 text-center">
-      <p className="font-heading text-7xl font-semibold text-ink-accent">404</p>
+    <section className="app-card mx-auto max-w-xl px-6 py-12 text-center">
+      <p className="font-heading text-7xl font-semibold text-app-accent">404</p>
       <h1 className="mt-4 text-3xl font-semibold">Тази легенда не съществува</h1>
-      <p className="mt-3 text-ink-muted">
+      <p className="mt-3 text-app-muted">
         Адресът, който търсите, е изчезнал безследно. Като тайното общество в тунелите, само че без пълнолуние.
       </p>
       <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">

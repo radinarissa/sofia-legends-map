@@ -58,7 +58,7 @@ export default function ReviewDialog({ legend, onClose, onReviewed }: ReviewDial
       scroll="paper"
       aria-labelledby="review-title"
     >
-      <DialogTitle id="review-title" sx={{ fontFamily: "var(--ink-font-heading)" }}>
+      <DialogTitle id="review-title" sx={{ fontFamily: "var(--app-font-heading)" }}>
         {legend.title}
       </DialogTitle>
 
@@ -72,17 +72,17 @@ export default function ReviewDialog({ legend, onClose, onReviewed }: ReviewDial
             <ScarinessDots value={legend.scariness} />
           </div>
 
-          <p className="m-0 text-lg text-ink-muted">{legend.shortDescription}</p>
+          <p className="m-0 text-lg text-app-muted">{legend.shortDescription}</p>
 
           <dl className="m-0 grid gap-3 sm:grid-cols-2">
             {facts.map((fact) => (
               <div key={fact.label}>
-                <dt className="text-xs font-semibold uppercase tracking-wide text-ink-muted">{fact.label}</dt>
+                <dt className="text-xs font-semibold uppercase tracking-wide text-app-muted">{fact.label}</dt>
                 <dd className="m-0">{fact.value}</dd>
               </div>
             ))}
             <div>
-              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-muted">Координати</dt>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-app-muted">Координати</dt>
               <dd className="m-0">
                 <a href={mapUrl} target="_blank" rel="noopener noreferrer">
                   {legend.lat}, {legend.lng} (виж на картата)

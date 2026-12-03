@@ -19,8 +19,8 @@ export default function LegendFacts({ legend }: LegendFactsProps) {
   return (
     <dl className="m-0 flex flex-col gap-3">
       {facts.map((fact) => (
-        <div key={fact.label} className="flex flex-col gap-0.5 border-b border-dashed border-ink-border pb-3 last:border-0 last:pb-0">
-          <dt className="text-xs font-semibold uppercase tracking-wide text-ink-muted">{fact.label}</dt>
+        <div key={fact.label} className="flex flex-col gap-0.5 border-b border-app-border pb-3 last:border-0 last:pb-0">
+          <dt className="text-xs font-semibold uppercase tracking-wide text-app-muted">{fact.label}</dt>
           <dd className="m-0">{fact.value}</dd>
         </div>
       ))}

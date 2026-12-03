@@ -19,7 +19,7 @@ export default function CommentSection({ legendId }: CommentSectionProps) {
   const addComment = useAddComment(legendId);
 
   return (
-    <section className="ink-card flex flex-col gap-5 p-5 md:p-8" aria-labelledby="comments-title">
+    <section className="app-card flex flex-col gap-5 p-5 md:p-8" aria-labelledby="comments-title">
       <h2 id="comments-title" className="m-0 text-2xl font-semibold">
         Коментари {!isPending && !isError && `(${comments.length})`}
       </h2>
@@ -32,7 +32,7 @@ export default function CommentSection({ legendId }: CommentSectionProps) {
           onSubmit={(text) => addComment.mutateAsync(text)}
         />
       ) : (
-        <Alert severity="info" sx={{ borderRadius: "var(--ink-radius)" }}>
+        <Alert severity="info" sx={{ borderRadius: "var(--app-radius)" }}>
           <Link to="/login" state={{ from: location.pathname }}>
             Влезте в профила си
           </Link>
@@ -46,7 +46,7 @@ export default function CommentSection({ legendId }: CommentSectionProps) {
 
       {!isPending && !isError &&
         (comments.length === 0 ? (
-          <p className="m-0 text-ink-muted">Още няма коментари. Бъдете първи!</p>
+          <p className="m-0 text-app-muted">Още няма коментари. Бъдете първи!</p>
         ) : (
           <ul className="m-0 flex list-none flex-col gap-4 p-0">
             {comments.map((comment) => (

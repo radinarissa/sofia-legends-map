@@ -45,8 +45,8 @@ export default function RouteDetailsPage() {
           <Chip label={`${formatKm(distance)} по права линия`} variant="outlined" size="small" />
         </div>
         <h1 className="m-0 text-3xl font-semibold md:text-5xl">{walk.title}</h1>
-        <p className="m-0 max-w-3xl text-lg text-ink-muted">{walk.description}</p>
-        {walk.bestTime && <p className="m-0 text-sm text-ink-muted">Най-подходящо време: {walk.bestTime}</p>}
+        <p className="m-0 max-w-3xl text-lg text-app-muted">{walk.description}</p>
+        {walk.bestTime && <p className="m-0 text-sm text-app-muted">Най-подходящо време: {walk.bestTime}</p>}
 
         {stops.length >= 2 && (
           <div>
@@ -65,7 +65,7 @@ export default function RouteDetailsPage() {
       </header>
 
       {stops.length < 2 ? (
-        <Alert severity="info" sx={{ borderRadius: "var(--ink-radius)" }}>
+        <Alert severity="info" sx={{ borderRadius: "var(--app-radius)" }}>
           Маршрутът временно няма достатъчно спирки.
         </Alert>
       ) : (

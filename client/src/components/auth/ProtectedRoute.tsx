@@ -19,7 +19,7 @@ export default function ProtectedRoute({ adminOnly = false }: ProtectedRouteProp
 
   if (adminOnly && !isAdmin) {
     return (
-      <Alert severity="warning" sx={{ borderRadius: "var(--ink-radius)" }}>
+      <Alert severity="warning" sx={{ borderRadius: "var(--app-radius)" }}>
         Само администратори имат достъп до тази страница.
       </Alert>
     );

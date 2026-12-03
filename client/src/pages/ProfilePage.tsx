@@ -20,12 +20,12 @@ export default function ProfilePage() {
     <div className="flex flex-col gap-10">
       <title>Моят профил · Легендите на София</title>
 
-      <header className="ink-card flex flex-col gap-2 p-5 md:p-6">
+      <header className="app-card flex flex-col gap-2 p-5 md:p-6">
         <div className="flex flex-wrap items-center gap-3">
           <h1 className="m-0 text-3xl font-semibold">Моят профил</h1>
           {isAdmin && <Chip label="Администратор" color="primary" size="small" />}
         </div>
-        <p className="m-0 text-ink-muted">
+        <p className="m-0 text-app-muted">
           {user?.name} · {user?.email}
         </p>
       </header>
@@ -42,8 +42,8 @@ export default function ProfilePage() {
         {!isPending &&
           !isError &&
           (favorites.length === 0 ? (
-            <div className="ink-card flex flex-col items-start gap-3 p-6">
-              <p className="m-0 text-ink-muted">
+            <div className="app-card flex flex-col items-start gap-3 p-6">
+              <p className="m-0 text-app-muted">
                 Още нямате любими легенди. Натиснете сърцето на легенда, за да я запазите тук.
               </p>
               <Button component={Link} to="/map" variant="contained">

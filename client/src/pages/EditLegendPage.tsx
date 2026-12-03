@@ -22,7 +22,7 @@ export default function EditLegendPage() {
     return (
       <Alert
         severity="info"
-        sx={{ borderRadius: "var(--ink-radius)" }}
+        sx={{ borderRadius: "var(--app-radius)" }}
         action={
           <Button component={Link} to={`/legends/${legend.slug}`} color="inherit" size="small">
             Виж легендата
@@ -40,11 +40,11 @@ export default function EditLegendPage() {
 
       <header>
         <h1 className="m-0 text-3xl font-semibold md:text-4xl">Редакция на предложение</h1>
-        <p className="mb-0 mt-2 text-ink-muted">След като запазите, легендата ще бъде прегледана отново.</p>
+        <p className="mb-0 mt-2 text-app-muted">След като запазите, легендата ще бъде прегледана отново.</p>
       </header>
 
       {legend.status === "rejected" && legend.rejectionReason && (
-        <Alert severity="warning" sx={{ borderRadius: "var(--ink-radius)" }}>
+        <Alert severity="warning" sx={{ borderRadius: "var(--app-radius)" }}>
           <strong>Причина за отказа:</strong> {legend.rejectionReason}
         </Alert>
       )}

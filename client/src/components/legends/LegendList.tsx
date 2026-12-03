@@ -64,7 +64,7 @@ export default function LegendList({ legends }: LegendListProps) {
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <span className="text-sm text-ink-muted">Групирай по:</span>
+        <span className="text-sm text-app-muted">Групирай по:</span>
         <ToggleButtonGroup
           size="small"
           color="primary"
@@ -80,7 +80,7 @@ export default function LegendList({ legends }: LegendListProps) {
       </div>
 
       {legends.length === 0 ? (
-        <div className="ink-card p-6 text-center text-ink-muted">Няма легенди, които отговарят на филтрите.</div>
+        <div className="app-card p-6 text-center text-app-muted">Няма легенди, които отговарят на филтрите.</div>
       ) : groupBy === "none" ? (
         <CardList legends={legends} />
       ) : (

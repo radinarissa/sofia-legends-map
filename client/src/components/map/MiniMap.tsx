@@ -12,7 +12,7 @@ interface MiniMapProps {
 
 export default function MiniMap({ lat, lng, title, category }: MiniMapProps) {
   return (
-    <div className="overflow-hidden rounded-ink">
+    <div className="overflow-hidden aprounded-app">
       <MapContainer center={[lat, lng]} zoom={16} scrollWheelZoom={false} className="h-56 w-full">
         <BaseTileLayer />
         <Marker position={[lat, lng]} icon={categoryIcon(category)} title={title} />

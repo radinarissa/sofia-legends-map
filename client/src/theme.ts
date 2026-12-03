@@ -1,7 +1,7 @@
 import { createTheme } from "@mui/material/styles";
 import type { ThemeMode } from "./types/theme";
 
-const headingFont = '"Fraunces", Georgia, serif';
+const fontFamily = 'Calibri, Carlito, "Segoe UI", Arial, sans-serif';
 
 export function createAppTheme(mode: ThemeMode) {
   const isNight = mode === "night";
@@ -9,32 +9,19 @@ export function createAppTheme(mode: ThemeMode) {
   return createTheme({
     palette: {
       mode: isNight ? "dark" : "light",
-      primary: { main: "#E07A5F", dark: "#c9654b", contrastText: "#ffffff" },
+      primary: isNight ? { main: "#60a5fa", dark: "#3b82f6" } : { main: "#2563eb", dark: "#1d4ed8" },
       text: isNight
-        ? { primary: "#e8ecf4", secondary: "#a3adc2" }
-        : { primary: "#1d2433", secondary: "#5b6475" },
+        ? { primary: "#e5e9f0", secondary: "#a0a9b8" }
+        : { primary: "#1f2937", secondary: "#5b6472" },
       background: isNight
-        ? { default: "#0f1626", paper: "#18223a" }
-        : { default: "#ffffff", paper: "#ffffff" },
-      divider: isNight ? "#2e3b57" : "#d6dfec",
+        ? { default: "#0f141b", paper: "#18202b" }
+        : { default: "#f5f6f8", paper: "#ffffff" },
+      divider: isNight ? "#2b3543" : "#dfe3e8",
     },
     typography: {
-      fontFamily: '"Source Sans 3", system-ui, sans-serif',
-      h1: { fontFamily: headingFont, fontWeight: 600 },
-      h2: { fontFamily: headingFont, fontWeight: 600 },
-      h3: { fontFamily: headingFont, fontWeight: 600 },
+      fontFamily,
       button: { textTransform: "none", fontWeight: 600 },
     },
-    shape: { borderRadius: 10 },
-    components: {
-      MuiCard: {
-        styleOverrides: {
-          root: {
-            borderRadius: 14,
-            borderBottom: "2px dashed #E07A5F",
-          },
-        },
-      },
-    },
+    shape: { borderRadius: 8 },
   });
 }

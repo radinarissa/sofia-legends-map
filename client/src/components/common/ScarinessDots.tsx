@@ -5,8 +5,8 @@ interface ScarinessDotsProps {
 export default function ScarinessDots({ value }: ScarinessDotsProps) {
   return (
     <span className="inline-flex text-sm tracking-wider" role="img" aria-label={`Страшност ${value} от 5`}>
-      <span className="text-ink-accent">{"●".repeat(value)}</span>
-      <span className="text-ink-border">{"●".repeat(5 - value)}</span>
+      <span className="text-app-accent">{"●".repeat(value)}</span>
+      <span className="text-app-border">{"●".repeat(5 - value)}</span>
     </span>
   );
 }

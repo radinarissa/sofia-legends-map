@@ -2,98 +2,109 @@
 @import "tailwindcss";
 
 :root {
-  --ink-bg-from: #ffffff;
-  --ink-bg-to: #cfe0f7;
-  --ink-surface: #ffffff;
-  --ink-text: #1d2433;
-  --ink-muted: #5b6475;
-  --ink-border: #d6dfec;
-  --ink-accent: #e07a5f;
-  --ink-accent-dark: #c9654b;
-  --ink-radius: 14px;
-  --ink-font-heading: "Fraunces", Georgia, serif;
-  --ink-font-body: "Source Sans 3", system-ui, sans-serif;
-  --ink-cat-ghosts: #5b6c8f;
-  --ink-cat-tunnels: #7a6450;
-  --ink-cat-curses: #8e3b5a;
-  --ink-cat-mysteries: #2f7f7a;
-  --ink-cat-myths: #e07a5f;
-  --ink-header-bg: rgba(255, 255, 255, 0.85);
-  --ink-error: #b42318;
+  --app-bg: #f5f6f8;
+  --app-surface: #ffffff;
+  --app-text: #1f2937;
+  --app-muted: #5b6472;
+  --app-border: #dfe3e8;
+  --app-header-bg: rgba(255, 255, 255, 0.9);
+  --app-accent: #2563eb;
+  --app-accent-dark: #1d4ed8;
+  --app-on-accent: #ffffff; 
+  --app-error: #b42318;
+  --app-radius: 8px;
+  --app-font-heading: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  --app-font-body: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+
+  --app-cat-ghosts: #5b6c8f;
+  --app-cat-tunnels: #7a6450;
+  --app-cat-curses: #8e3b5a;
+  --app-cat-mysteries: #2f7f7a;
+  --app-cat-myths: #c2410c;
 }
 
 :root[data-theme="night"] {
-  --ink-bg-from: #0f1626;
-  --ink-bg-to: #1d2c4a;
-  --ink-surface: #18223a;
-  --ink-text: #e8ecf4;
-  --ink-muted: #a3adc2;
-  --ink-border: #2e3b57;
-  --ink-header-bg: rgba(15, 22, 38, 0.85);
-  --ink-error: #f97066;
-  .map-tiles {
-  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6);
-  }
-  color-scheme: dark; 
+  --app-bg: #0f141b;
+  --app-surface: #18202b;
+  --app-text: #e5e9f0;
+  --app-muted: #a0a9b8;
+  --app-border: #2b3543;
+  --app-header-bg: rgba(15, 20, 27, 0.9);
+  --app-accent: #60a5fa;
+  --app-accent-dark: #3b82f6;
+  --app-on-accent: #0b1220;
+  --app-error: #f97066;
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-ink-text: var(--ink-text);
-  --color-ink-muted: var(--ink-muted);
-  --color-ink-accent: var(--ink-accent);
-  --color-ink-border: var(--ink-border);
-  --color-ink-surface: var(--ink-surface);
-  --color-ink-error: var(--ink-error);
-  --font-heading: var(--ink-font-heading);
-  --font-body: var(--ink-font-body);
-  --radius-ink: var(--ink-radius);
+  --color-app-text: var(--app-text);
+  --color-app-muted: var(--app-muted);
+  --color-app-accent: var(--app-accent);
+  --color-app-on-accent: var(--app-on-accent);
+  --color-app-border: var(--app-border);
+  --color-app-surface: var(--app-surface);
+  --color-app-error: var(--app-error);
+  --font-heading: var(--app-font-heading);
+  --font-body: var(--app-font-body);
+  --radius-app: var(--app-radius);
 }
 
 @layer base {
   body {
     margin: 0;
     min-height: 100vh;
-    background: linear-gradient(180deg, var(--ink-bg-from) 0%, var(--ink-bg-to) 100%);
-    background-attachment: fixed;
-    color: var(--ink-text);
-    font-family: var(--ink-font-body);
+    background: var(--app-bg);
+    color: var(--app-text);
+    font-family: var(--app-font-body);
   }
 
   h1,
   h2,
   h3 {
-    font-family: var(--ink-font-heading);
-    color: var(--ink-text);
+    font-family: var(--app-font-heading);
+    color: var(--app-text);
   }
 
   a {
-    color: var(--ink-accent);
+    color: var(--app-accent);
   }
 }
 
 @layer components {
-  .ink-card {
-    background: var(--ink-surface);
-    border-radius: var(--ink-radius);
-    border-bottom: 2px dashed var(--ink-accent);
+  .app-card {
+    background: var(--app-surface);
+    border: 1px solid var(--app-border);
+    border-radius: var(--app-radius);
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
   }
 
   .nav-link.active {
-    color: var(--ink-accent);
+    color: var(--app-accent);
     font-weight: 700;
   }
 }
 
 .leaflet-container {
-  font-family: var(--ink-font-body);
+  font-family: var(--app-font-body);
 }
 
 .leaflet-container a {
-  color: var(--ink-accent);
+  color: var(--app-accent);
 }
 
 .leaflet-popup-content-wrapper {
-  border-radius: var(--ink-radius);
+  border-radius: var(--app-radius);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--app-surface);
+  color: var(--app-text);
+}
+
+:root[data-theme="night"] .map-tiles {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6);
 }
 
 .legend-pin {
@@ -106,14 +117,9 @@
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: var(--ink-accent);
+  background: var(--app-accent);
   border: 3px solid #ffffff;
-  box-shadow: 0 2px 6px rgba(29, 36, 51, 0.35);
-  transition: transform 0.15s;
-}
-
-.legend-pin:hover span {
-  transform: scale(1.2);
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.35);
 }
 
 .route-pin {
@@ -128,15 +134,15 @@
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: var(--ink-accent);
-  color: #ffffff;
-  font: 700 14px/1 var(--ink-font-body);
+  background: var(--app-accent);
+  color: var(--app-on-accent);
+  font: 700 14px/1 var(--app-font-body);
   border: 3px solid #ffffff;
-  box-shadow: 0 2px 6px rgba(29, 36, 51, 0.35);
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.35);
 }
 
 .route-line {
-  stroke: var(--ink-accent);
+  stroke: var(--app-accent);
 }
 
 .legend-cluster {
@@ -151,29 +157,42 @@
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background: var(--ink-accent);
-  color: #ffffff;
-  font: 700 14px/1 var(--ink-font-body);
+  background: var(--app-accent);
+  color: var(--app-on-accent);
+  font: 700 14px/1 var(--app-font-body);
   border: 3px solid #ffffff;
   box-shadow:
-    0 0 0 6px rgba(224, 122, 95, 0.25),
-    0 2px 8px rgba(29, 36, 51, 0.3);
+    0 0 0 6px rgba(37, 99, 235, 0.25),
+    0 2px 8px rgba(16, 24, 40, 0.3);
+}
+
+.legend-cluster-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--app-accent);
+  color: var(--app-on-accent);
+  font: 700 12px/1 var(--app-font-body);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
 }
 
 .category-bg--ghosts {
-  background: var(--ink-cat-ghosts);
+  background: var(--app-cat-ghosts);
 }
 .category-bg--tunnels {
-  background: var(--ink-cat-tunnels);
+  background: var(--app-cat-tunnels);
 }
 .category-bg--curses {
-  background: var(--ink-cat-curses);
+  background: var(--app-cat-curses);
 }
 .category-bg--mysteries {
-  background: var(--ink-cat-mysteries);
+  background: var(--app-cat-mysteries);
 }
 .category-bg--myths {
-  background: var(--ink-cat-myths);
+  background: var(--app-cat-myths);
 }
 
 .category-pin {
@@ -190,7 +209,7 @@
   border-radius: 50%;
   color: #ffffff;
   border: 3px solid #ffffff;
-  box-shadow: 0 2px 6px rgba(29, 36, 51, 0.35);
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.35);
   transition: transform 0.15s;
 }
 
@@ -208,23 +227,4 @@
   .category-pin span {
     transition: none;
   }
-}
-
-.legend-cluster-key {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--ink-accent);
-  color: #ffffff;
-  font: 700 12px/1 var(--ink-font-body);
-  box-shadow: 0 0 0 3px rgba(224, 122, 95, 0.25);
-}
-
-.leaflet-popup-content-wrapper,
-.leaflet-popup-tip {
-  background: var(--ink-surface);
-  color: var(--ink-text);
 }

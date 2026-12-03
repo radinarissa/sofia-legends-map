@@ -29,7 +29,7 @@
 | 4 | Данни | Собствен backend: Node.js, Express и MongoDB Atlas |
 | 5 | UI библиотека | Material UI: Card, Dialog, Table, TextField, Select, Autocomplete, Slider, Rating, Chip, Drawer, Menu, Accordion, ToggleButton, Snackbar, Alert, Tooltip, Badge |
 | 6 | Работа с данни | Филтриране, търсене и сортиране на сървъра; групиране на клиента |
-| 7 | Стилизиране | Tailwind CSS и дизайн токени с префикс `--ink-`; адаптивно оформление |
+| 7 | Стилизиране | Tailwind CSS и собствени CSS променливи (дизайн токени) с префикс `--app-`; светъл и нощен режим; адаптивно оформление |
 | 8 | Състояния на заявките | `Loader` и `ErrorMessage` с бутон „Опитай пак“ на всяка страница с данни |
 | 9 | TypeScript | Целият клиент е на TypeScript (`client/src/types/`) |
 | 10 | Брой страници | 12 страници (минимумът за 1 човек е 3) |

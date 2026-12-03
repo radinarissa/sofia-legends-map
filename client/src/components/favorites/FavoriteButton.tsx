@@ -58,9 +58,9 @@ export default function FavoriteButton({ legendId, withLabel = false, className 
         aria-pressed={isFavorite}
         className={className}
         sx={{
-          color: isFavorite ? "var(--ink-accent)" : "var(--ink-muted)",
-          bgcolor: "var(--ink-surface)",
-          "&:hover": { bgcolor: "var(--ink-surface)" },
+          color: isFavorite ? "var(--app-accent)" : "var(--app-muted)",
+          bgcolor: "var(--app-surface)",
+          "&:hover": { bgcolor: "var(--app-surface)" },
         }}
       >
         <FavoriteIcon />

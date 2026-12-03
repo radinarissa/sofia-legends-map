@@ -6,7 +6,7 @@ import useGetMyRating from "../../hooks/ratings/useGetMyRating";
 import useRateLegend from "../../hooks/ratings/useRateLegend";
 import { getErrorMessage } from "../../api/getErrorMessage";
 
-const accentStars = { "& .MuiRating-iconFilled": { color: "var(--ink-accent)" } };
+const accentStars = { "& .MuiRating-iconFilled": { color: "var(--app-accent)" } };
 
 interface LegendRatingProps {
   legend: Legend;
@@ -26,16 +26,16 @@ export default function LegendRating({ legend }: LegendRatingProps) {
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-col gap-0.5">
-        <span className="text-xs font-semibold uppercase tracking-wide text-ink-muted">Оценка на читателите</span>
+        <span className="text-xs font-semibold uppercase tracking-wide text-app-muted">Оценка на читателите</span>
         <div className="flex flex-wrap items-center gap-2">
           <Rating value={legend.ratingAverage} precision={0.5} readOnly size="small" sx={accentStars} />
-          <span className="text-sm text-ink-muted">{countText}</span>
+          <span className="text-sm text-app-muted">{countText}</span>
         </div>
       </div>
 
       {isAuthenticated ? (
         <div className="flex flex-col gap-0.5">
-          <span id="my-rating-label" className="text-xs font-semibold uppercase tracking-wide text-ink-muted">
+          <span id="my-rating-label" className="text-xs font-semibold uppercase tracking-wide text-app-muted">
             Вашата оценка
           </span>
           <Rating

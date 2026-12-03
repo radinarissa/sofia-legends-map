@@ -11,7 +11,7 @@ export default function ErrorMessage({ error, title = "Нещо се обърк�
   return (
     <Alert
       severity="error"
-      sx={{ borderRadius: "var(--ink-radius)" }}
+      sx={{ borderRadius: "var(--app-radius)" }}
       action={
         onRetry && (
           <Button color="inherit" size="small" onClick={onRetry}>

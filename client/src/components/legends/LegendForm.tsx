@@ -62,7 +62,7 @@ export default function LegendForm({ initialLegend, submitLabel, isPending, erro
   };
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="ink-card flex flex-col gap-8 p-5 md:p-8">
+    <form onSubmit={handleSubmit} noValidate className="app-card flex flex-col gap-8 p-5 md:p-8">
       {Boolean(error) && <Alert severity="error">{getErrorMessage(error)}</Alert>}
 
       <FormSection title="Основно">
@@ -195,7 +195,7 @@ export default function LegendForm({ initialLegend, submitLabel, isPending, erro
         </div>
 
         <div className="px-2">
-          <p id="legend-scariness-label" className="m-0 text-sm text-ink-muted">
+          <p id="legend-scariness-label" className="m-0 text-sm text-app-muted">
             Страшност: {values.scariness} от 5
           </p>
           <Slider
@@ -211,7 +211,7 @@ export default function LegendForm({ initialLegend, submitLabel, isPending, erro
       </FormSection>
 
       <FormSection title="Източници">
-        <p className="m-0 text-sm text-ink-muted">
+        <p className="m-0 text-sm text-app-muted">
           Откъде знаете историята? Статия, книга, предаване. Поне един източник е задължителен.
         </p>
 
@@ -251,7 +251,7 @@ export default function LegendForm({ initialLegend, submitLabel, isPending, erro
         </div>
       </FormSection>
 
-      <div className="flex flex-col gap-3 border-t border-dashed border-ink-border pt-6">
+      <div className="flex flex-col gap-3 border-t border-app-border pt-6">
         {submitted && hasErrors && (
           <Alert severity="warning">Има полета за поправяне. Проверете маркираните в червено.</Alert>
         )}

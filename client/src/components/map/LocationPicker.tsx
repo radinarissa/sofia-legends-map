@@ -32,9 +32,9 @@ export default function LocationPicker({ value, onChange, error }: LocationPicke
   return (
     <div className="flex flex-col gap-2">
       <span className="text-sm font-semibold">Място на картата</span>
-      <p className="m-0 text-sm text-ink-muted">Кликнете върху картата, за да отбележите къде се разказва легендата.</p>
+      <p className="m-0 text-sm text-app-muted">Кликнете върху картата, за да отбележите къде се разказва легендата.</p>
 
-      <div className={`overflow-hidden rounded-ink border-2 ${error ? "border-red-600" : "border-ink-border"}`}>
+      <div className={`overflow-hidden aprounded-app border-2 ${error ? "border-red-600" : "border-app-border"}`}>
         <MapContainer
           center={value ? [value.lat, value.lng] : SOFIA_CENTER}
           zoom={value ? 16 : 12}
@@ -49,7 +49,7 @@ export default function LocationPicker({ value, onChange, error }: LocationPicke
         </MapContainer>
       </div>
 
-      <p className={`m-0 text-sm ${error ? "text-red-700" : "text-ink-muted"}`}>
+      <p className={`m-0 text-sm ${error ? "text-red-700" : "text-app-muted"}`}>
         {error ?? (value ? `Избрано място: ${value.lat}, ${value.lng}` : "Още не е избрано място")}
       </p>
     </div>

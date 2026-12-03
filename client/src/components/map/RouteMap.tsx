@@ -12,7 +12,7 @@ export default function RouteMap({ stops }: RouteMapProps) {
   const positions = stops.map((stop): [number, number] => [stop.lat, stop.lng]);
 
   return (
-    <div className="ink-card overflow-hidden">
+    <div className="app-card overflow-hidden">
       {}
       <MapContainer
         bounds={positions}

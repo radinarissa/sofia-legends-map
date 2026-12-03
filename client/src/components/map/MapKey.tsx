@@ -11,7 +11,7 @@ export default function MapKey() {
           {CATEGORY_LABELS[category]}
         </li>
       ))}
-      <li className="flex items-center gap-2 text-sm text-ink-muted">
+      <li className="flex items-center gap-2 text-sm text-app-muted">
         <span className="legend-cluster-key" aria-hidden="true">
           3
         </span>

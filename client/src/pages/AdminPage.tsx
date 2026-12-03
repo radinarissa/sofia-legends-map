@@ -51,7 +51,7 @@ export default function AdminPage() {
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="m-0 text-3xl font-semibold md:text-4xl">Модерация</h1>
-          <p className="mb-0 mt-2 text-ink-muted">Прегледайте предложените легенди, преди да се появят на картата.</p>
+          <p className="mb-0 mt-2 text-app-muted">Прегледайте предложените легенди, преди да се появят на картата.</p>
         </div>
         <ToggleButtonGroup
           exclusive
@@ -76,9 +76,9 @@ export default function AdminPage() {
       {!isPending &&
         !isError &&
         (sortedLegends.length === 0 ? (
-          <div className="ink-card p-6 text-center text-ink-muted">Няма легенди в тази група.</div>
+          <div className="app-card p-6 text-center text-app-muted">Няма легенди в тази група.</div>
         ) : (
-          <TableContainer className="ink-card">
+          <TableContainer className="app-card">
             <Table size="small" aria-label="Легенди за модерация" sx={{ minWidth: 720 }}>
               <TableHead>
                 <TableRow>

@@ -31,10 +31,10 @@ export default function CommentItem({ comment, legendId }: CommentItemProps) {
   };
 
   return (
-    <li className="flex flex-col gap-2 border-b border-dashed border-ink-border pb-4 last:border-0 last:pb-0">
+    <li className="flex flex-col gap-2 border-b border-app-border pb-4 last:border-0 last:pb-0">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <span className="font-semibold">{comment.author?.name ?? "Изтрит потребител"}</span>
-        <span className="text-xs text-ink-muted">
+        <span className="text-xs text-app-muted">
           {formatDate(comment.createdAt)}
           {wasEdited(comment.createdAt, comment.updatedAt) && " · редактиран"}
         </span>

@@ -29,7 +29,7 @@ export default function MySubmissions() {
       {!isPending &&
         !isError &&
         (legends.length === 0 ? (
-          <div className="ink-card p-6 text-ink-muted">
+          <div className="app-card p-6 text-app-muted">
             Още не сте предлагали легенди. Знаете история за място в София? Разкажете я!
           </div>
         ) : (
@@ -37,14 +37,14 @@ export default function MySubmissions() {
             {legends.map((legend) => (
               <li
                 key={legend._id}
-                className="ink-card flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between"
+                className="app-card flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between"
               >
                 <div className="flex min-w-0 flex-col gap-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="font-heading text-lg font-semibold">{legend.title}</span>
                     <StatusChip status={legend.status} />
                   </div>
-                  <span className="text-sm text-ink-muted">Изпратена на {formatDate(legend.createdAt)}</span>
+                  <span className="text-sm text-app-muted">Изпратена на {formatDate(legend.createdAt)}</span>
                   {legend.status === "rejected" && legend.rejectionReason && (
                     <span className="text-sm text-red-700">Причина за отказа: {legend.rejectionReason}</span>
                   )}

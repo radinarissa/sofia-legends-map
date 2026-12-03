@@ -19,7 +19,7 @@ export default function TopicLinks() {
             clickable
             variant="outlined"
             color="primary"
-            sx={{ fontSize: "1rem", height: 40, px: 1, backgroundColor: "var(--ink-surface)" }}
+            sx={{ fontSize: "1rem", height: 40, px: 1, backgroundColor: "var(--app-surface)" }}
           />
         ))}
       </div>

@@ -29,7 +29,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
             <button
               type="button"
               onClick={() => setOpenIndex(index)}
-              className="group cursor-pointer overflow-hidden rounded-ink border-0 bg-transparent p-0"
+              className="group cursor-pointer overflow-hidden aprounded-app border-0 bg-transparent p-0"
               aria-label={`Увеличи снимка ${index + 1}`}
             >
               <img
@@ -39,7 +39,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
                 className="aspect-[4/3] w-full object-cover transition-transform group-hover:scale-105"
               />
             </button>
-            <figcaption className="text-xs text-ink-muted">{credit(image)}</figcaption>
+            <figcaption className="text-xs text-app-muted">{credit(image)}</figcaption>
           </figure>
         ))}
       </div>
@@ -56,7 +56,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
               <CloseIcon />
             </IconButton>
             <img src={current.url} alt={title} className="block max-h-[80vh] w-full object-contain" />
-            <figcaption className="px-4 py-3 text-sm text-ink-muted">{credit(current)}</figcaption>
+            <figcaption className="px-4 py-3 text-sm text-app-muted">{credit(current)}</figcaption>
           </figure>
         )}
       </Dialog>

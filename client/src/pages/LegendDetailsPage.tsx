@@ -56,12 +56,12 @@ export default function LegendDetailsPage() {
           <CredibilityChip value={legend.credibility} />
         </div>
         <h1 className="m-0 text-3xl font-semibold md:text-5xl">{legend.title}</h1>
-        <p className="m-0 max-w-3xl text-lg text-ink-muted">{legend.shortDescription}</p>
+        <p className="m-0 max-w-3xl text-lg text-app-muted">{legend.shortDescription}</p>
       </header>
 
       {}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <div className="ink-card flex flex-col gap-8 p-5 md:p-8">
+        <div className="app-card flex flex-col gap-8 p-5 md:p-8">
           <div className="flex max-w-prose flex-col gap-4 text-[1.05rem] leading-relaxed">
             {paragraphs.map((paragraph, index) => (
               <p key={index} className="m-0">
@@ -73,9 +73,9 @@ export default function LegendDetailsPage() {
           <SourcesList sources={legend.sources} />
         </div>
 
-        <aside className="ink-card flex flex-col gap-5 self-start p-5">
+        <aside className="app-card flex flex-col gap-5 self-start p-5">
           <LegendFacts legend={legend} />
-          <div className="border-t border-dashed border-ink-border pt-4">
+          <div className="border-t border-app-border pt-4">
             <LegendRating legend={legend} />
           </div>
           {}

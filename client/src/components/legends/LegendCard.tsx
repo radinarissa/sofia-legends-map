@@ -23,9 +23,9 @@ export default function LegendCard({ legend }: LegendCardProps) {
 
           <h3 className="m-0 text-lg font-semibold leading-snug">{legend.title}</h3>
 
-          <p className="m-0 line-clamp-2 text-sm text-ink-muted">{legend.shortDescription}</p>
+          <p className="m-0 line-clamp-2 text-sm text-app-muted">{legend.shortDescription}</p>
 
-          <div className="flex items-center justify-between gap-2 text-sm text-ink-muted">
+          <div className="flex items-center justify-between gap-2 text-sm text-app-muted">
             <span className="inline-flex items-center gap-1">
               <PlaceOutlinedIcon fontSize="small" />
               {legend.district}

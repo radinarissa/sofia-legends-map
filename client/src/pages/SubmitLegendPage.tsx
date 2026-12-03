@@ -12,7 +12,7 @@ export default function SubmitLegendPage() {
 
       <header>
         <h1 className="m-0 text-3xl font-semibold md:text-4xl">Предложи легенда</h1>
-        <p className="mb-0 mt-2 text-ink-muted">
+        <p className="mb-0 mt-2 text-app-muted">
           Знаете история за място в София? Разкажете я. След като я изпратите, администратор ще я прегледа, а
           след одобрение тя ще се появи на картата.
         </p>

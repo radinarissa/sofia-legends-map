@@ -54,10 +54,10 @@ export default function Navbar() {
       position="sticky"
       elevation={0}
       color="transparent"
-      sx={{backgroundColor: "var(--ink-header-bg)", backdropFilter: "blur(8px)", borderBottom: "1px solid var(--ink-border)" }}
+      sx={{backgroundColor: "var(--app-header-bg)", backdropFilter: "blur(8px)", borderBottom: "1px solid var(--app-border)" }}
     >
       <Toolbar className="mx-auto w-full max-w-6xl">
-        <NavLink to="/" className="font-heading text-xl font-semibold text-ink-text no-underline">
+        <NavLink to="/" className="font-heading text-xl font-semibold text-app-text no-underline">
           Легендите на София
         </NavLink>
 
@@ -112,7 +112,7 @@ export default function Navbar() {
         <List sx={{ width: 260 }} component="nav">
           {isAuthenticated && (
             <>
-              <p className="m-0 px-4 py-3 text-sm text-ink-muted">Здравейте, {user?.name}</p>
+              <p className="m-0 px-4 py-3 text-sm text-app-muted">Здравейте, {user?.name}</p>
               <Divider />
             </>
           )}
